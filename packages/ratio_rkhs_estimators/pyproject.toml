@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ratio-rkhs-estimators"
+version = "0.1.0"
+description = "Ratio-type RKHS estimators of the target prior under label shift: PRE, KRE, TWO, CCE, VAR, VIS (Vaz et al.) and LDA, with data-driven hyperparameter selection."
+requires-python = ">=3.9"
+authors = [
+    { name = "Irène Gijbels" },
+    { name = "Małgorzata Łazęcka" },
+    { name = "Jan Mielniczuk" },
+    { name = "Johan Segers" },
+]
+dependencies = ["numpy", "scipy", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

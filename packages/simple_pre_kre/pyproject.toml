@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple-pre-kre"
+version = "0.1.0"
+description = "Simple projection (PRE) and kernel ratio (KRE) estimators of the target prior under label shift, with asymptotic variance estimates."
+requires-python = ">=3.9"
+authors = [
+    { name = "Irène Gijbels" },
+    { name = "Małgorzata Łazęcka" },
+    { name = "Jan Mielniczuk" },
+    { name = "Johan Segers" },
+]
+dependencies = ["numpy", "scipy", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
